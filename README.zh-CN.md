@@ -2,6 +2,8 @@
 
 # dsh-syncx
 
+[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)
+
 **把 DeepSeek Harness (dsh) 的 profile 同步到你自己的 Git 仓库 —— 一个密钥都不外泄。**
 按 profile 快照、配置内联密钥自动脱敏、凭证 AES 加密、推送前硬闸拦截明文敏感信息。
 
